@@ -5,6 +5,6 @@
 #print(word)
 #word = word.lower().strip()
 #print(word)
-costumer = "  scArf  "
-costumer = costumer.strip().lower()
-print(costumer)
+customer = "  scArf  "
+customer = customer.strip().lower()
+print(customer)
