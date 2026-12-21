@@ -30,3 +30,4 @@ I'm learning Python from scratch and these are my programs.
 Short drills I do most days to keep my basics sharp.
 - boxes.py - (a box holds one thing; a new thing replaces the old one)
 - split.py - (cuts a line of text at the commas)
+- text.py - (cleans messy text with strip and lower; a box only changes when you put the clean text back)
