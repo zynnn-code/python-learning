@@ -32,3 +32,4 @@ Short drills I do most days to keep my basics sharp.
 - split.py - (cuts a line of text at the commas)
 - text.py - (cleans messy text with strip and lower; a box only changes when you put the clean text back)
 - fstring.py - (puts boxes inside a sentence with f"...{box}...")
+- numbers_and_money.py - (sums with prices, and showing money with 2 decimals using :.2f)
